@@ -8,6 +8,7 @@ const auth = require('./authentication/authRoutes.js')
 const products = require('./products/productsRoutes.js')
 const clients = require('./clients/clientsRouter.js')
 const address = require('./address/addressRouter.js')
+const shop = require('./shopping/shopRouter.js')
 
 const app = express()
 
@@ -23,6 +24,7 @@ app.use('/authentication', auth)
 app.use('/products', products)
 app.use('/clients', clients)
 app.use('/address', address)
+app.use('/shop', shop)
 
 app.use(errorHandler)
 
