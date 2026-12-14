@@ -5,6 +5,15 @@ async function getShoppings() {
     return shoppings
 }
 
+async function getShoppingById(shopId) {
+    const shopping = await Shopping.find({
+        _id: shopId
+    })
+
+    return shopping
+}
+
 module.exports = {
-    getShoppings
+    getShoppings,
+    getShoppingById
 }
